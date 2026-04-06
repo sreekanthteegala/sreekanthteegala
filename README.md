@@ -1,133 +1,191 @@
-<h1 align="center">Hi there, I'm Sreekanth Teegala 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI Engineering · Generative AI · RAG · Python · Kotlin Android</b><br/>
-  <i>B.Tech CSE @ Lovely Professional University | CGPA: 8.10</i>
-</p>
+```
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        T E E G A L A   S R E E K A N T H                    ║
+║                                                              ║
+║        AI Engineer  ·  Android Dev  ·  Researcher           ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-<p align="center">
-  <a href="https://linkedin.com/in/sreekanthteegala">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ryker034@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/sreekanthteegala">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+with+RAG+%26+GenAI;Android+apps+that+make+a+difference;Turning+research+into+real-world+solutions;B.Tech+CSE+%40+LPU+%7C+CGPA%3A+8.10)](https://git.io/typing-svg)
 
----
+<br/>
 
-## 🙋‍♂️ About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sreekanthteegala)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ryker034@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sreekanthteegala)
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Lovely Professional University
-- 🤖 Passionate about **AI/ML, Generative AI, and RAG systems**
-- 📱 Also build **Android apps** with Kotlin
-- 📄 Published a **research book chapter** on POS Tagging with VSMs & HMMs — accepted in *CGAIML2025*
-- 📍 Based in **Hyderabad, India**
-- 📬 Reach me at **ryker034@gmail.com**
+</div>
 
----
+<br/>
 
-## 🚀 Featured Projects
+## ⚡ Who Am I?
 
-### 🧠 [Document Intelligence System (RAG Q&A)](https://github.com/sreekanthteegala)
-> Python · FastAPI · FAISS · Hugging Face
+```python
+sreekanth = {
+    "location"   : "Hyderabad, India 🇮🇳",
+    "education"  : "B.Tech CSE @ Lovely Professional University",
+    "cgpa"       : 8.10,
+    "focus"      : ["Generative AI", "RAG Systems", "Android Development"],
+    "published"  : "VSMs & HMMs for POS Tagging — CGAIML2025 Book Series",
+    "currently"  : "Building AI-powered apps & exploring LLMs",
+    "fun_fact"   : "I scored a perfect 10 CGPA in 10th grade 🎯"
+}
+```
 
-Built an end-to-end RAG pipeline for PDF ingestion and natural-language Q&A. Includes semantic search with FAISS, automated text chunking pipelines, and RESTful APIs with hallucination control.
+<br/>
 
----
+## 🔭 Featured Projects
 
-### 📱 [Udyog Saarthi – Job Coaching Android App](https://github.com/sreekanthteegala/Udyog-Saarthi-App)
-> Kotlin · XML · Android Studio
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An Android app providing career coaching, resume building, and job search support. Features Fragment-based navigation, Job Listings, Institutes Directory, Job Fairs, and Document Uploads.
+### 🧠 Document Intelligence System
+> **RAG · FastAPI · FAISS · Hugging Face**
 
----
+End-to-end RAG pipeline for PDF ingestion and natural-language Q&A. Semantic search with FAISS, automated chunking pipelines, and RESTful APIs with hallucination control.
 
-### 🏷️ [POS Tagging Using VSMs & HMMs](https://github.com/sreekanthteegala/Part-of-Speech-Tagging-Using-Vector-Space-Models-and-HMMs)
-> Python · NLTK · NumPy
+`Python` `FastAPI` `FAISS` `HuggingFace`
 
-A hybrid POS tagging system combining Vector Space Models and Hidden Markov Models. Built custom word embeddings and engineered an HMM to model sequential tag dependencies — also published as a research paper.
+</td>
+<td width="50%" valign="top">
 
----
+### 📱 [Udyog Saarthi](https://github.com/sreekanthteegala/Udyog-Saarthi-App)
+> **Android · Kotlin · Career Coaching App**
+
+Job coaching app with Resume Builder, Job Listings, Institutes Directory & Document Uploads. Fragment-based navigation with a clean, accessible UI.
+
+`Kotlin` `XML` `Android Studio`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏷️ [POS Tagging — VSMs & HMMs](https://github.com/sreekanthteegala/Part-of-Speech-Tagging-Using-Vector-Space-Models-and-HMMs)
+> **Published Research · Python · NLTK**
+
+Hybrid POS tagger combining Vector Space Models with Hidden Markov Models. Custom word embeddings + sequential tag dependency modeling. **Published in CGAIML2025.**
+
+`Python` `NLTK` `NumPy`
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ [Retinal Disease AI Diagnostics](https://github.com/sreekanthteegala/AI-Assisted-Optical-Diagnostics-for-Retinal-Diseases)
+> **Computer Vision · Deep Learning**
+
+AI-powered diagnostic system for detecting retinal diseases using optical imaging and deep learning models.
+
+`Python` `TensorFlow` `OpenCV` `Jupyter`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎮 [RunnerBot](https://github.com/sreekanthteegala/RunnerBot)
-> C# · Unity
+> **Unity · Test Automation · C#**
 
-Automated gameplay testing bot for a Unity runner game.
+Automated gameplay testing bot for a Unity runner game — handles in-game mechanics and edge case testing automatically.
+
+`C#` `Unity`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [Portfolio](https://github.com/sreekanthteegala/Portfolio)
+> **Web · TypeScript**
+
+Personal portfolio website built with modern TypeScript tooling.
+
+`TypeScript` `React`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+**🧬 AI / ML**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**📱 Mobile & Web**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
+**💻 Languages & Tools**
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
+
+</div>
+
+<br/>
+
+## 🏆 Milestones
+
+```
+📖  Research Published  ──────────────────────────────  Jan 2025
+    "Utilizing VSMs and HMMs for Advanced POS Tagging"
+     Accepted in CGAIML2025 AI/ML Book Series
+
+☁️  Cloud Computing ──────────────────────────────────  Oct 2024
+    NPTEL Certification · IIT Kharagpur
+
+📊  Data Visualization in Excel ──────────────────────  Dec 2024
+    Coursera Certified
+
+📱  Programming Fundamentals in Kotlin ───────────────  Nov 2024
+    Coursera Certified
+
+💻  Data Structures & Algorithms in C++ ──────────────  Aug 2024
+    Board Infinity · 3-month intensive training
+```
+
+<br/>
+
+<div align="center">
 
 ---
 
-### 👁️ [AI-Assisted Optical Diagnostics for Retinal Diseases](https://github.com/sreekanthteegala/AI-Assisted-Optical-Diagnostics-for-Retinal-Diseases)
-> Python · Jupyter Notebook
+```
+╔═══════════════════════════════════════════════════╗
+║   "The best way to predict the future            ║
+║    is to build it — with AI."                    ║
+╚═══════════════════════════════════════════════════╝
+```
 
-AI-based diagnostic system for detecting retinal diseases using optical imaging.
+![Profile Views](https://komarev.com/ghpvc/?username=sreekanthteegala&color=00d9ff&style=flat-square&label=PROFILE+VIEWS)
 
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-**Mobile & Frameworks**
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-**Databases & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
----
-
-## 🏆 Achievements & Certifications
-
-- 📖 **Research Paper Accepted** — *"Utilizing VSMs and HMMs for Advanced POS Tagging"* in CGAIML2025 AI/ML Book Series (Jan 2025)
-- ☁️ **Cloud Computing** — NPTEL, IIT Kharagpur (Oct 2024)
-- 📊 **Data Visualization in Excel** — Coursera (Dec 2024)
-- 📱 **Programming Fundamentals in Kotlin** — Coursera (Nov 2024)
-- 💻 **Data Structures & Algorithms in C++** — Board Infinity (Aug 2024)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sreekanthteegala&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreekanthteegala&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sreekanthteegala&theme=tokyonight&hide_border=true" width="60%" />
-</p>
-
----
-
-<p align="center">
-  <i>"Building intelligent systems, one model at a time."</i>
-</p>
+</div>
